@@ -65,8 +65,8 @@ while True:
             
 
     elif choice == "7":
-        print("Goodbye!")
+        print("Goodbye")
         break
 
     else:
-        print("Invalid choice")
+        print("Wrong choice")
